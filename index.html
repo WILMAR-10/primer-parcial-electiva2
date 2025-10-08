@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deliveries de Lujo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #0a0a0a;
+            color: #f5f5f5;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 40px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 100px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 60px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 300;
+            letter-spacing: 8px;
+            margin-bottom: 20px;
+            color: #d4af37;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            color: #999;
+            letter-spacing: 3px;
+            font-weight: 300;
+        }
+
+        .restaurants {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 60px;
+            margin-top: 80px;
+        }
+
+        .restaurant-card {
+            background: #111;
+            padding: 40px;
+            border: 1px solid #222;
+            transition: all 0.3s ease;
+        }
+
+        .restaurant-card:hover {
+            border-color: #d4af37;
+            transform: translateY(-5px);
+        }
+
+        .restaurant-card h2 {
+            font-size: 1.8rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            color: #f5f5f5;
+        }
+
+        .cuisine {
+            color: #d4af37;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .description {
+            color: #aaa;
+            font-size: 1rem;
+            margin-bottom: 25px;
+        }
+
+        .price {
+            font-size: 1.1rem;
+            color: #999;
+            letter-spacing: 1px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 120px;
+            padding-top: 60px;
+            border-top: 1px solid #333;
+            color: #666;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DELIVERIES DE LUJO</h1>
+            <p class="tagline">EXPERIENCIA GASTRONÓMICA EXCLUSIVA</p>
+        </header>
+
+        <main>
+            <div class="restaurants">
+                <div class="restaurant-card">
+                    <h2>Le Bernardin</h2>
+                    <p class="cuisine">Cocina Francesa</p>
+                    <p class="description">Exquisita cocina francesa con mariscos de la más alta calidad. Una experiencia culinaria inigualable.</p>
+                    <p class="price">Desde $150 por persona</p>
+                </div>
+
+                <div class="restaurant-card">
+                    <h2>Masa</h2>
+                    <p class="cuisine">Sushi Premium</p>
+                    <p class="description">Sushi omakase preparado por maestros japoneses con ingredientes importados directamente de Tokio.</p>
+                    <p class="price">Desde $300 por persona</p>
+                </div>
+
+                <div class="restaurant-card">
+                    <h2>Eleven Madison Park</h2>
+                    <p class="cuisine">Alta Cocina Americana</p>
+                    <p class="description">Menú degustación de autor con productos locales de temporada y presentación impecable.</p>
+                    <p class="price">Desde $250 por persona</p>
+                </div>
+
+                <div class="restaurant-card">
+                    <h2>Per Se</h2>
+                    <p class="cuisine">Cocina Contemporánea</p>
+                    <p class="description">Experiencia gastronómica de nueve platos con maridaje de vinos premium seleccionados.</p>
+                    <p class="price">Desde $350 por persona</p>
+                </div>
+
+                <div class="restaurant-card">
+                    <h2>Alinea</h2>
+                    <p class="cuisine">Gastronomía Molecular</p>
+                    <p class="description">Arte culinario de vanguardia que desafía los sentidos con técnicas innovadoras.</p>
+                    <p class="price">Desde $280 por persona</p>
+                </div>
+
+                <div class="restaurant-card">
+                    <h2>Daniel</h2>
+                    <p class="cuisine">Haute Cuisine</p>
+                    <p class="description">Elegancia francesa clásica con toques modernos. Caviar, foie gras y trufa negra.</p>
+                    <p class="price">Desde $200 por persona</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>DELIVERIES DE LUJO © 2025 | SERVICIO EXCLUSIVO</p>
+        </footer>
+    </div>
+</body>
+</html>
